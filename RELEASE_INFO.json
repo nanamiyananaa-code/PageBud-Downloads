@@ -1,5 +1,5 @@
 {
-  "version": "5.10.0-alpha-r804",
+  "version": "5.10.0-alpha-r875",
   "architecture": "amd64",
   "product": "PageBud",
   "publisher": "nana",
@@ -8,7 +8,7 @@
   "status": "public-unsigned-prerelease",
   "signed": false,
   "sourceCodePublished": false,
-  "releaseURL": "https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/tag/v5.10.0-alpha-r804",
+  "releaseURL": "https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/tag/v5.10.0-alpha-r875",
   "formalReleaseReadiness": "BLOCKED",
   "pendingChecks": [
     {
@@ -37,36 +37,6 @@
     }
   ],
   "files": [
-    {
-      "name": "PageBud-Setup-5.10.0-alpha-r804-windows-x64.exe",
-      "bytes": 246864048,
-      "sha256": "dd099833d6dbddf52b5663b794689ab3376aae445d9bfd36ebe39cbe63589cf5"
-    },
-    {
-      "name": "PageBud-Update-5.10.0-alpha-r804-windows-x64.exe",
-      "bytes": 246864047,
-      "sha256": "1ff3b0e9d1f22960b886bd232bbfb7e4d31474308e0b5445754dc386943e3a20"
-    },
-    {
-      "name": "PageBud-Offline-5.10.0-alpha-r804-windows-x64.zip",
-      "bytes": 1313117313,
-      "sha256": "23eb18603fab9ac1afe19d8492b8aba01585af34ce71e1fb4c474f708279558b"
-    },
-    {
-      "name": "README.md",
-      "bytes": 7574,
-      "sha256": "08c192bcc3e740a1a3cf852ce47657fadab913e6556bc3c9cf57948a1e39900e"
-    },
-    {
-      "name": "RELEASE_NOTES.md",
-      "bytes": 1590,
-      "sha256": "f9e98d4a710b48f333e1c8444e687171e8e86d061101fabc23dad25f8a5e8e8a"
-    },
-    {
-      "name": "PRIVACY_DRAFT.md",
-      "bytes": 4731,
-      "sha256": "552d2a09dc732933c64115c6afaa3d167e0a9bc63fb2d14050dd67e897764b59"
-    },
     {
       "name": "PageBud-Intro-Windows-r9-clear.mp4",
       "bytes": 4994454,
@@ -103,6 +73,36 @@
       "bytes": 2671263,
       "sha256": "26116f99df29eaa51e419a76ea51ff7e07e57128c2312243ba2c1ad79d641fa0",
       "url": "https://github.com/user-attachments/assets/b8c1a79b-0ed6-4a39-8d66-54d9b4a05139"
+    },
+    {
+      "name": "PageBud-Setup-5.10.0-alpha-r875-windows-x64.exe",
+      "bytes": 162547179,
+      "sha256": "371bbeaa9ae266bcd6fa44eac51f6ed727b45c101202d2e39f8828bac25e83d4"
+    },
+    {
+      "name": "PageBud-Update-5.10.0-alpha-r875-windows-x64.exe",
+      "bytes": 162547178,
+      "sha256": "de979857829b8c114e6e35d7064044419e4828719a4519354c6084f2cb9643ae"
+    },
+    {
+      "name": "PageBud-Offline-5.10.0-alpha-r875-windows-x64.zip",
+      "bytes": 1201468524,
+      "sha256": "b4b1ac266d8e4f2181854b5aacd60e32221381956863e8ce8135e86bcaddcc34"
+    },
+    {
+      "name": "README.md",
+      "bytes": 7611,
+      "sha256": "9b95dd43a30b931cf401ab84b3e08c2873cd401cdc4859ffca058560b73bf04b"
+    },
+    {
+      "name": "RELEASE_NOTES.md",
+      "bytes": 1724,
+      "sha256": "8e2580c4a9509cb993357742902fa98b5486cb80bd43b4ef5dae42ef4e901365"
+    },
+    {
+      "name": "PRIVACY_DRAFT.md",
+      "bytes": 4806,
+      "sha256": "ae3e5bc392bdb360de985867c9c15543cd8a4ba33db36f3e9040f55668512033"
     }
   ]
 }
