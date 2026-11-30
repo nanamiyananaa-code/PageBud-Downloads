@@ -91,13 +91,13 @@
     },
     {
       "name": "README.md",
-      "bytes": 7611,
-      "sha256": "9b95dd43a30b931cf401ab84b3e08c2873cd401cdc4859ffca058560b73bf04b"
+      "bytes": 7824,
+      "sha256": "b590bb439e74a6ea183bd018d428e1c3f76bd1511cc9eeb82a3a6ffd984fd9c1"
     },
     {
       "name": "RELEASE_NOTES.md",
-      "bytes": 1724,
-      "sha256": "8e2580c4a9509cb993357742902fa98b5486cb80bd43b4ef5dae42ef4e901365"
+      "bytes": 1932,
+      "sha256": "46703f3c2ee9db35583d931cd04503ae771a1370d155031d4533a0814ff3459c"
     },
     {
       "name": "PRIVACY_DRAFT.md",
