@@ -1,5 +1,5 @@
 {
-  "version": "5.10.0-alpha-r884",
+  "version": "5.10.0-alpha-r931",
   "architecture": "amd64",
   "product": "PageBud",
   "publisher": "nana",
@@ -8,7 +8,7 @@
   "status": "public-unsigned-prerelease",
   "signed": false,
   "sourceCodePublished": false,
-  "releaseURL": "https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/tag/v5.10.0-alpha-r884",
+  "releaseURL": "https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/tag/v5.10.0-alpha-r931",
   "formalReleaseReadiness": "BLOCKED",
   "pendingChecks": [
     {
@@ -75,34 +75,34 @@
       "url": "https://github.com/user-attachments/assets/b8c1a79b-0ed6-4a39-8d66-54d9b4a05139"
     },
     {
-      "name": "PageBud-Setup-5.10.0-alpha-r884-windows-x64.exe",
-      "bytes": 162581948,
-      "sha256": "788d97e9191072a8f58f5008fa8234c15169e48068afa2aedb4f97dd8d9782fa"
+      "name": "PageBud-Setup-5.10.0-alpha-r931-windows-x64.exe",
+      "bytes": 163295464,
+      "sha256": "13bff1a088bc3152d68c0dc28dfbeb0c09589ed8d1d8e33dfd7ed7b9687b9163"
     },
     {
-      "name": "PageBud-Update-5.10.0-alpha-r884-windows-x64.exe",
-      "bytes": 162581947,
-      "sha256": "d53816be7668c4196ee2c1c244d38234bc0b05bdfe9358fcee88f1b09b84b5c0"
+      "name": "PageBud-Update-5.10.0-alpha-r931-windows-x64.exe",
+      "bytes": 163295463,
+      "sha256": "b61eeeda3a9d97ab6f2392f31f49e77f9579cd3cc0f8118446e51e85b717d889"
     },
     {
-      "name": "PageBud-Offline-5.10.0-alpha-r884-windows-x64.zip",
-      "bytes": 1201544639,
-      "sha256": "5eb2dd620e8a609b9f0f228debf6b1e537a52e909e3915c8938fd46da4a5a14f"
+      "name": "PageBud-Offline-5.10.0-alpha-r931-windows-x64.zip",
+      "bytes": 1203208046,
+      "sha256": "9b67f2e7fdb6d79317b1c45cb7d863ca5b539ca78bb330f6fc783f39366b571f"
     },
     {
       "name": "README.md",
       "bytes": 7926,
-      "sha256": "0632786d41df1e3d4e02641dae3f6abe67df05f4b67f061d53892433e59ad4b2"
+      "sha256": "03597b0b3a7bf0420a6edea426bf86a1ca115fe05f0d8c1c0726ab38b460ed70"
     },
     {
       "name": "RELEASE_NOTES.md",
-      "bytes": 2251,
-      "sha256": "3c9480ebe76f6efe86e9c2b8ea4de30ca1c76ebb9f0799880c1542b54b07b191"
+      "bytes": 1339,
+      "sha256": "fa851ba7870ec33192d1a3a7d65bd7f25bf9f0291c86f7044b9601b00425d07b"
     },
     {
       "name": "PRIVACY_DRAFT.md",
-      "bytes": 4806,
-      "sha256": "ae3e5bc392bdb360de985867c9c15543cd8a4ba33db36f3e9040f55668512033"
+      "bytes": 5012,
+      "sha256": "d739f7101a85cdd2a447072bc4d3172decd64080dde1f79f7125834e260fd757"
     }
   ]
 }

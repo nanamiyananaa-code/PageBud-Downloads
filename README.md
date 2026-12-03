@@ -4,7 +4,7 @@
 
 个人发布者：nana  
 联系邮箱：foxappleccc@gmail.com  
-当前下载：5.10.0-alpha-r884 · Windows 64 位 · **未签名公开试用版（Pre-release）**
+当前下载：5.10.0-alpha-r931 · Windows 64 位 · **未签名公开试用版（Pre-release）**
 
 ## 看一段实际操作
 
@@ -14,11 +14,11 @@ https://github.com/user-attachments/assets/e6e8612c-df2a-4139-9b36-b035872af49c
 
 ## 下载安装
 
-**[下载独立安装包（Setup，约 156 MiB）](https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/download/v5.10.0-alpha-r884/PageBud-Setup-5.10.0-alpha-r884-windows-x64.exe)** · [版本与全部附件](https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/tag/v5.10.0-alpha-r884)
+**[下载独立安装包（Setup，约 156 MiB）](https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/download/v5.10.0-alpha-r931/PageBud-Setup-5.10.0-alpha-r931-windows-x64.exe)** · [版本与全部附件](https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/tag/v5.10.0-alpha-r931)
 
-1. 首次使用下载 `PageBud-Setup-5.10.0-alpha-r884-windows-x64.exe`，运行安装向导。
-2. 已有页芽的用户可选择 [升级包](https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/download/v5.10.0-alpha-r884/PageBud-Update-5.10.0-alpha-r884-windows-x64.exe)；升级前确认数据已保存，并保留独立备份。
-3. [SHA256SUMS.txt](https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/download/v5.10.0-alpha-r884/SHA256SUMS.txt) 提供文件校验值；可使用 PowerShell 的 `Get-FileHash -Algorithm SHA256 -LiteralPath '安装包完整路径'` 核对。
+1. 首次使用下载 `PageBud-Setup-5.10.0-alpha-r931-windows-x64.exe`，运行安装向导。
+2. 已有页芽的用户可选择 [升级包](https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/download/v5.10.0-alpha-r931/PageBud-Update-5.10.0-alpha-r931-windows-x64.exe)；升级前确认数据已保存，并保留独立备份。
+3. [SHA256SUMS.txt](https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/download/v5.10.0-alpha-r931/SHA256SUMS.txt) 提供文件校验值；可使用 PowerShell 的 `Get-FileHash -Algorithm SHA256 -LiteralPath '安装包完整路径'` 核对。
 
 安装包支持选择程序安装位置；正常升级及标准卸载保留本地学习数据。建议先使用少量非敏感资料体验，并保留自己的独立备份。
 
@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/e6e8612c-df2a-4139-9b36-b035872af49c
 - [新版阅读器完整操作样片](tutorials/reader-r806.md)：选书、开始学习、摘录与心得、结束保存，以及从笔记返回原文。
 
 - 核心安装包保留功能、文字教程、海报和字幕。需要视频时，在教程内点击下载；完成后可离线观看。网络不可用时仍可使用本地学习与笔记功能。
-- [完整离线便携包（约 1.12 GiB）](https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/download/v5.10.0-alpha-r884/PageBud-Offline-5.10.0-alpha-r884-windows-x64.zip) 包含全部教程，解压后运行页芽.exe；需要安装时运行同目录 PageBud-Setup.exe。
+- [完整离线便携包（约 1.12 GiB）](https://github.com/nanamiyananaa-code/PageBud-Downloads/releases/download/v5.10.0-alpha-r931/PageBud-Offline-5.10.0-alpha-r931-windows-x64.zip) 包含全部教程，解压后运行页芽.exe；需要安装时运行同目录 PageBud-Setup.exe。
 - r804及以后可检查 GitHub 公开预览版更新；本版新安装或此前未设置时，“自动下载更新”默认开启，明确关闭过的选择会保留。安装前仍需点击确认，不会直接中断当前学习。r796用户请先手动运行本页升级包。
 - GitHub 的网络可达性会影响下载与检查速度；当前没有另设镜像服务器。完整离线包可供网络不便的用户手动传递。
 
@@ -82,12 +82,12 @@ https://github.com/user-attachments/assets/e6e8612c-df2a-4139-9b36-b035872af49c
 
 ## 如何查看访问与下载统计
 
-![安装包下载次数](https://img.shields.io/github/downloads/nanamiyananaa-code/PageBud-Downloads/v5.10.0-alpha-r884/PageBud-Setup-5.10.0-alpha-r884-windows-x64.exe?label=%E5%AE%89%E8%A3%85%E5%8C%85%E4%B8%8B%E8%BD%BD%E6%AC%A1%E6%95%B0&cacheSeconds=3600)
+![安装包下载次数](https://img.shields.io/github/downloads/nanamiyananaa-code/PageBud-Downloads/v5.10.0-alpha-r931/PageBud-Setup-5.10.0-alpha-r931-windows-x64.exe?label=%E5%AE%89%E8%A3%85%E5%8C%85%E4%B8%8B%E8%BD%BD%E6%AC%A1%E6%95%B0&cacheSeconds=3600)
 
-![升级包下载次数](https://img.shields.io/github/downloads/nanamiyananaa-code/PageBud-Downloads/v5.10.0-alpha-r884/PageBud-Update-5.10.0-alpha-r884-windows-x64.exe?label=%E5%8D%87%E7%BA%A7%E5%8C%85%E4%B8%8B%E8%BD%BD%E6%AC%A1%E6%95%B0&cacheSeconds=3600)
+![升级包下载次数](https://img.shields.io/github/downloads/nanamiyananaa-code/PageBud-Downloads/v5.10.0-alpha-r931/PageBud-Update-5.10.0-alpha-r931-windows-x64.exe?label=%E5%8D%87%E7%BA%A7%E5%8C%85%E4%B8%8B%E8%BD%BD%E6%AC%A1%E6%95%B0&cacheSeconds=3600)
 
 - **访问量、独立访客与来源**：发布账号登录后打开 [Insights → Traffic](https://github.com/nanamiyananaa-code/PageBud-Downloads/graphs/traffic)。GitHub提供最近14天数据；访客数据按小时更新，来源及热门页面按天更新，时间使用UTC。
-- **安装包与升级包下载次数**：上方徽章分别读取当前版本附件，可能有缓存延迟；历史版本的下载次数仍保留在各自发行页，不会因更新清空。[GitHub实时附件数据](https://api.github.com/repos/nanamiyananaa-code/PageBud-Downloads/releases/tags/v5.10.0-alpha-r884)中的 `download_count` 为原始计数。
+- **安装包与升级包下载次数**：上方徽章分别读取当前版本附件，可能有缓存延迟；历史版本的下载次数仍保留在各自发行页，不会因更新清空。[GitHub实时附件数据](https://api.github.com/repos/nanamiyananaa-code/PageBud-Downloads/releases/tags/v5.10.0-alpha-r931)中的 `download_count` 为原始计数。
 - **次数不等于人数**：重复下载、验证请求及自动访问可能影响计数；校验文件和许可ZIP没有并入安装包徽章。下载计数无法证明安装成功、独立用户数或实际使用人数。
 - 如需长期访问趋势，应定期保存最近14天数据。本仓库未增加独立访问追踪器或付费统计服务；下载徽章由免费Shields.io显示。
 
